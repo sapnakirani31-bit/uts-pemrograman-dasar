@@ -1,0 +1,91 @@
+/* Aturan dasar untuk kerapian */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    padding: 20px;
+    background-color: #f4f4f4;
+}
+
+section {
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* 4. Aturan CSS - Paragraf */
+/* Semua paragraf (<p>) berwarna biru. */
+p {
+    color: blue;
+    line-height: 1.6;
+}
+
+/* 4. Aturan CSS - Heading H1 */
+/* Heading H1 berwarna merah dan rata tengah. */
+/* 6. Contoh penggunaan ID selector untuk heading utama */
+#heading-utama {
+    color: red;
+    text-align: center;
+    border-bottom: 2px solid red;
+    padding-bottom: 10px;
+}
+
+/* 4. Aturan CSS - Gambar Profil */
+/* Gambar profil memiliki lebar 300px dan border radius 50% (membulat). */
+#profil-img {
+    width: 300px;
+    height: 300px; /* Tambahkan height agar bulatan sempurna */
+    border-radius: 50%; 
+    object-fit: cover; /* Memastikan gambar tetap terlihat baik saat dibulatkan */
+    display: block; /* Agar margin auto berfungsi */
+    margin: 20px auto; /* Menengahkan gambar */
+    border: 5px solid #ccc;
+}
+
+/* 4. Aturan CSS - Daftar Hobi */
+/* Daftar hobi menggunakan font-family Verdana dengan ukuran 16px. */
+#daftar-hobi {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 16px;
+    padding-left: 40px;
+}
+
+/* 6. Contoh penggunaan CLASS selector */
+/* Class untuk teks berwarna hijau. */
+.teks-hijau {
+    color: green !important; /* Gunakan !important jika diperlukan untuk menimpa aturan lain */
+    font-weight: bold;
+}
+
+/* Tambahan: Styling untuk tag blockquote */
+blockquote {
+    border-left: 5px solid #007bff;
+    padding: 10px 20px;
+    margin: 20px 0;
+    background-color: #e9ecef;
+    font-style: italic;
+}
+
+/* Tambahan: Styling untuk tag pre dan code */
+pre {
+    background-color: #333;
+    color: white;
+    padding: 15px;
+    border-radius: 5px;
+    overflow-x: auto;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+code {
+    font-family: 'Courier New', Courier, monospace;
+}
+
+/* Styling untuk h2 sections */
+.section-heading {
+    color: #007bff;
+    border-bottom: 1px dashed #007bff;
+    padding-bottom: 5px;
+}
+
+/* Catatan: Pseudo-class a:hover sudah dideklarasikan secara inline di index.html sebagai demonstrasi */
